@@ -1,5 +1,5 @@
-// Вставь сюда Project URL и anon/public key из Supabase → Project Settings → API.
+// Supabase public browser configuration. Never put a secret/service_role key here.
 window.TANKS_CHAT_CONFIG = {
-  url: "YOUR_SUPABASE_PROJECT_URL",
-  anonKey: "YOUR_SUPABASE_ANON_KEY"
+  url: "https://sgqjkkbzygtsfrvdnpqg.supabase.co",
+  anonKey: "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE"
 };
