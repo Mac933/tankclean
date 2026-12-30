@@ -17,7 +17,8 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#2e4d12;font
 .btn{font-size:26px;font-weight:800;padding:14px 44px;border:0;border-radius:14px;background:#c0392b;color:#fff;box-shadow:0 4px 0 #7b241c}
 .btn:active{transform:translateY(3px);box-shadow:none}
 .hidden{display:none!important}
-</style></head><body>
+</style><link rel="stylesheet" href="./chat.css">
+</head><body>
 <canvas id="game"></canvas>
 <div id="hud" class="ui">❤ 3&nbsp;&nbsp;Врагов: 6</div>
 <button id="pauseBtn" class="ui hidden">❚❚</button>
@@ -324,4 +325,9 @@ function loop(now){requestAnimationFrame(loop);let frame=Math.min(.1,(now-last)/
 requestAnimationFrame(loop);
 // test hook (headless check)
 window.__test={newWorld,step,drive,shoot,world:()=>world,setInput:(d,f)=>{inputDir=d;firing=f;},start:startGame};
-</script></body></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./chat-config.js"></script>
+<script src="./chat.js"></script>
+<button id="tankChatToggle" type="button">💬 Чат</button>
+<div id="tankChatPanel" hidden><div id="tankChatHead"><span>🌍 Общий чат</span><button id="tankChatClose" type="button" aria-label="Закрыть">×</button></div><div id="tankChatStatus">Подключение…</div><div id="tankChatMessages" aria-live="polite"></div><form id="tankChatForm"><input id="tankChatInput" maxlength="300" autocomplete="off" placeholder="Написать сообщение…"><button id="tankChatSend" type="submit">➤</button></form><div id="tankChatHint">До 300 символов · не отправляй личные данные</div></div>
+</body></html>
