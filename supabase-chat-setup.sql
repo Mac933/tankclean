@@ -14,7 +14,50 @@ drop policy if exists "Signed-in players can send chat" on public.chat_messages;
 create policy "Signed-in players can send chat" on public.chat_messages for insert to authenticated with check (auth.uid() = user_id);
 grant select, insert on public.chat_messages to authenticated;
 grant usage, select on sequence public.chat_messages_id_seq to authenticated;
--- Enable INSERT events for Supabase Realtime:
+
+-- Server-side anti-spam: enforced by Postgres, not just by the browser.
+create or replace function public.enforce_chat_rate_limit()
+returns trigger
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  recent_count integer;
+begin
+  if auth.uid() is null or new.user_id is distinct from auth.uid() then
+    raise exception 'Chat authentication required';
+  end if;
+
+  perform pg_advisory_xact_lock(hashtextextended(new.user_id::text, 0));
+
+  if exists (
+    select 1 from public.chat_messages
+    where user_id = new.user_id
+      and created_at > now() - interval '3 seconds'
+  ) then
+    raise exception 'Please wait before sending another message';
+  end if;
+
+  select count(*) into recent_count
+  from public.chat_messages
+  where user_id = new.user_id
+    and created_at > now() - interval '1 minute';
+
+  if recent_count >= 20 then
+    raise exception 'Chat rate limit reached. Try again in a minute';
+  end if;
+
+  return new;
+end;
+$$;
+
+drop trigger if exists chat_messages_rate_limit on public.chat_messages;
+create trigger chat_messages_rate_limit
+before insert on public.chat_messages
+for each row execute function public.enforce_chat_rate_limit();
+
+-- Enable INSERT events for Supabase Realtime.
 do $$ begin
   alter publication supabase_realtime add table public.chat_messages;
 exception when duplicate_object then null;
