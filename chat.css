@@ -1,0 +1,14 @@
+#tankChatToggle{position:fixed;z-index:20;right:12px;top:66px;border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:10px 14px;background:rgba(15,35,10,.88);color:#fff;font:700 15px system-ui;box-shadow:0 3px 12px #0006;touch-action:manipulation}
+#tankChatPanel{position:fixed;z-index:21;right:10px;top:116px;width:min(340px,calc(100vw - 20px));height:min(440px,calc(100dvh - 145px));display:flex;flex-direction:column;background:rgba(17,30,15,.97);color:#fff;border:1px solid #8aab69;border-radius:16px;box-shadow:0 8px 30px #0009;font:14px system-ui;overflow:hidden;touch-action:pan-y}
+#tankChatPanel[hidden],#tankChatToggle[hidden]{display:none}
+#tankChatHead{display:flex;align-items:center;justify-content:space-between;padding:11px 13px;background:#304b20;font-weight:800}
+#tankChatClose{border:0;background:transparent;color:#fff;font-size:23px;padding:0 5px}
+#tankChatStatus{padding:5px 12px;font-size:11px;color:#c5d8b5;background:#24391a}
+#tankChatMessages{flex:1;overflow-y:auto;padding:10px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}
+.tank-chat-msg{background:#30452a;border-radius:10px;padding:7px 9px;overflow-wrap:anywhere}
+.tank-chat-name{font-weight:800;color:#b9df87;font-size:12px;margin-bottom:2px}
+.tank-chat-time{float:right;color:#aab99e;font-size:10px;margin-left:8px}
+#tankChatForm{display:flex;gap:6px;padding:9px;background:#263b1d}
+#tankChatInput{min-width:0;flex:1;border:1px solid #718a5d;border-radius:10px;padding:10px;background:#f5f7f1;color:#182214;font:14px system-ui;touch-action:manipulation}
+#tankChatSend{border:0;border-radius:10px;padding:0 13px;background:#d18b27;color:#171006;font-weight:800;touch-action:manipulation}
+#tankChatHint{padding:0 10px 8px;background:#263b1d;color:#b8c8ad;font-size:10px}
