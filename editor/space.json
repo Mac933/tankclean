@@ -1,0 +1,8 @@
+{
+  "description": "Редактор танковых карт: сетка тайлов, палитра тайлов, танк, физика движения и управление файлами карт и тайлов.",
+  "entry": "client/dist/index.html",
+  "name": "Редактор карт",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "redaktor-kart"
+}

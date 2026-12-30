@@ -1,0 +1,82 @@
+[input text: Название карты = Первая карта]
+[button: ↩] [button: ↪] [button: −] [button: +] [button: Вписать] [button: ▶ Тест]
+[button: 🖌 Кисть] [button: 🧽 Ластик] [button: 🪣 Заливка] [button: 💧 Пипетка] [button: ✋ Рука] [button: 🏁 Спавн] [button: 🛡 Враг] [button: 🎯 Турель]
+[button: 🌱 Земля] [button: 🧱 Объекты] [button: ⟳ 0°] [button: ⇋ Зеркало]
+Кисть
+[select: Размер кисти = 1×1* | 2×2 | 3×3]
+[button: 🎨 Тайлы] [button: 📁 Файлы] [button: 🗺 Карты] [button: ⚙ Настройки]
+[input text: Поиск тайла]
+Камень
+Стена · слой: объекты · ⛔ непроходимый · 💥 HP 5
+[button: ✏ Свойства]
+[button:
+Бонус молния
+] [button:
+Кирпич
+⛔ 💥3
+] [button:
+Кирпич тёмный
+⛔ 💥3
+] [button:
+Воронка
+] [button:
+Трава
+] [button:
+Трава 2
+] [button:
+Ёж
+⛔ 💥4
+] [button:
+Ёж 2
+⛔ 💥4
+] [button:
+Металл / бетон
+⛔ 💥10
+] [button:
+Металл / бетон 2
+⛔ 💥10
+] [button:
+Камушки
+] [button:
+Дорога перекрёсток
+] [button:
+Дорога конец
+] [button:
+Дорога гориз.
+] [button:
+Дорога верт.
+] [button:
+Песок / земля
+] [button:
+Песок край
+] [button:
+Плита
+] [button:
+Плита 2
+] [button:
+Плита битая
+] [button:
+Плита битая 2
+] [button:
+Плита битая 3
+] [button:
+Камень
+⛔ 💥5
+] [button:
+Камень 2
+⛔ 💥5
+] [button:
+Танк (спавн)
+] [button:
+Танк врага
+] [button:
+Колея поворот
+] [button:
+Колея угол
+] [button:
+Колея конец
+] [button:
+Колея гориз.
+] [button:
+Колея верт.
+]

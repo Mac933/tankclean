@@ -1,0 +1,147 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-151b8e53-b8fe-4c9b-8a64-0c39696ec869/",
+  "duration_ms": 7087.784141,
+  "output_dir": "/home/hatch/workspace/ts-spaces/redaktor-kart/audits/2026-12-27T20-39-20Z-332984895",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/redaktor-kart/audits/2026-12-27T20-39-20Z-332984895/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/redaktor-kart/audits/2026-12-27T20-39-20Z-332984895/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 758,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/redaktor-kart/audits/2026-12-27T20-39-20Z-332984895/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 0,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 0,
+  "external_fetch_failure_samples": [],
+  "blocked_requests": [],
+  "external_requests": [],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3944,
+      "bytes_down": 4661
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 51,
+  "aria_snapshot": "- banner:\n  - textbox \"Название карты\": Первая карта\n  - status\n  - 'button \"В бой: первая карта, наш танк ездит и стреляет\"': ⚔ В бой\n  - button \"Сохранить карту\": 💾 Сохранить карту\n  - button \"Открыть первую карту (физическую)\": 🧱 Первая (физическая)\n  - button \"Случайная карта\": 🎲 Случайная карта\n- toolbar \"Инструменты\":\n  - button \"🖌 Кисть\" [pressed]\n  - button \"🧽 Ластик\"\n  - button \"✋ Рука\"\n  - button \"🪣 Заливка\"\n  - button \"💧 Пипетка\"\n  - button \"🏁 Спавн\"\n  - button \"🛡 Враг\"\n  - button \"🎯 Турель\"\n  - button \"🌱 Земля\"\n  - button \"🧱 Объекты\" [pressed]\n  - button \"Повернуть тайл на 90 градусов\": ⟳ Поворот 0°\n  - button \"Отразить тайл\": ⇋ Зеркало\n  - 'button \"Авто-повороты колеи, дороги и края песка: включены. Выключить и ставить тайлы вручную\" [pressed]': \"🔀 Авто-повороты/песок: вкл\"\n  - text: Растушёвка песка\n  - slider \"Растушёвка песка\": \"55\"\n  - text: 55 Размер кисти\n  - combobox \"Размер кисти\":\n    - option \"1×1\" [selected]\n    - option \"2×2\"\n    - option \"3×3\"\n  - button \"Отменить\" [disabled]: ↩ Отмена\n  - button \"Повторить\" [disabled]: ↪ Повтор\n  - button \"Масштаб минус\": − Масштаб\n  - button \"Масштаб плюс\": + Масштаб\n  - button \"Вписать карту\": ⛶ Вписать карту\n- main:\n  - img \"Холст карты\"\n  - complementary:\n    - tablist \"Панели редактора\":\n      - tab \"🎨 Тайлы\" [selected]\n      - tab \"📁 Файлы\"\n      - tab \"🗺 Карты\"\n      - tab \"⚙ Настройки\"\n    - textbox \"Поиск тайла\"\n    - img \"Камень\"\n    - text: \"Камень Стена · слой: объекты · ⛔ непроходимый · 💥 HP 5\"\n    - button \"Изменить свойства тайла\": ✏ Свойства\n    - button \"Тайл Бонус молния\":\n      - img \"Бонус молния\"\n      - text: Бонус молния\n    - button \"Тайл Кирпич\":\n      - img \"Кирпич\"\n      - text: Кирпич ⛔ 💥3\n    - button \"Тайл Кирпич тёмный\":\n      - img \"Кирпич тёмный\"\n      - text: Кирпич тёмный ⛔ 💥3\n    - button \"Тайл Воронка\":\n      - img \"Воронка\"\n      - text: Воронка\n    - button \"Тайл Трава\":\n      - img \"Трава\"\n      - text: Трава\n    - button \"Тайл Трава 2\":\n      - img \"Трава 2\"\n      - text: Трава 2\n    - button \"Тайл Ёж\":\n      - img \"Ёж\"\n      - text: Ёж ⛔ 💥4\n    - button \"Тайл Ёж 2\":\n      - img \"Ёж 2\"\n      - text: Ёж 2 ⛔ 💥4\n    - button \"Тайл Металл / бетон\":\n      - img \"Металл / бетон\"\n      - text: Металл / бетон ⛔ 💥10\n    - button \"Тайл Металл / бетон 2\":\n      - img \"Металл / бетон 2\"\n      - text: Металл / бетон 2 ⛔ 💥10\n    - button \"Тайл Камушки\":\n      - img \"Камушки\"\n      - text: Камушки\n    - button \"Тайл Дорога перекрёсток\":\n      - img \"Дорога перекрёсток\"\n      - text: Дорога перекрёсток\n    - button \"Тайл Дорога конец\":\n      - img \"Дорога конец\"\n      - text: Дорога конец\n    - button \"Тайл Дорога гориз.\":\n      - img \"Дорога гориз.\"\n      - text: Дорога гориз.\n    - button \"Тайл Дорога верт.\":\n      - img \"Дорога верт.\"\n      - text: Дорога верт.\n    - button \"Тайл Песок / земля\":\n      - img \"Песок / земля\"\n      - text: Песок / земля\n    - button \"Тайл Песок край\":\n      - img \"Песок край\"\n      - text: Песок край\n    - button \"Тайл Плита\":\n      - img \"Плита\"\n      - text: Плита\n    - button \"Тайл Плита 2\":\n      - img \"Плита 2\"\n      - text: Плита 2\n    - button \"Тайл Плита битая\":\n      - img \"Плита битая\"\n      - text: Плита битая\n    - button \"Тайл Плита битая 2\":\n      - img \"Плита битая 2\"\n      - text: Плита битая 2\n    - button \"Тайл Плита битая 3\":\n      - img \"Плита битая 3\"\n      - text: Плита битая 3\n    - button \"Тайл Камень\" [pressed]:\n      - img \"Камень\"\n      - text: Камень ⛔ 💥5\n    - button \"Тайл Камень 2\":\n      - img \"Камень 2\"\n      - text: Камень 2 ⛔ 💥5\n    - button \"Тайл Танк (спавн)\":\n      - img \"Танк (спавн)\"\n      - text: Танк (спавн)\n    - button \"Тайл Танк врага\":\n      - img \"Танк врага\"\n      - text: Танк врага\n    - button \"Тайл Колея поворот\":\n      - img \"Колея поворот\"\n      - text: Колея поворот\n    - button \"Тайл Колея угол\":\n      - img \"Колея угол\"\n      - text: Колея угол\n    - button \"Тайл Колея конец\":\n      - img \"Колея конец\"\n      - text: Колея конец\n    - button \"Тайл Колея гориз.\":\n      - img \"Колея гориз.\"\n      - text: Колея гориз.\n    - button \"Тайл Колея верт.\":\n      - img \"Колея верт.\"\n      - text: Колея верт.",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/redaktor-kart/audits/2026-12-27T20-39-20Z-332984895/document-text.txt",
+    "chars": 1561,
+    "truncated": false,
+    "visible_words": 158
+  },
+  "audit_session_id": "ac9dbe02-52ab-4cd7-bcd0-8869cf847fe9",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 1796,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 1420,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 2668.9162610000003,
+  "cold_launch_ms": 2021.2476499999998,
+  "desktop_ms": 4311.715503,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 91,
+    "contrast_light_count": 3,
+    "contrast_dark_count": 3,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 100,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 0,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 16
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0,
+    "phone_bar": "app_shell"
+  }
+}

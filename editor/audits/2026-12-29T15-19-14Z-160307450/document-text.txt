@@ -1,0 +1,129 @@
+[input text: Название карты = Первая карта]
+[button: 🧱 Первая (физическая)] [button: 🎲 Случайная карта] [button: ⚔ В бой] [button: 💾 Сохранить карту
+[hidden] Сохранить
+]
+[button:
+🖌
+Кисть
+] [button:
+🧽
+Ластик
+] [button:
+✋
+Рука
+] [button:
+🪣
+Заливка
+] [button:
+💧
+Пипетка
+] [button:
+🏁
+Спавн
+] [button:
+🛡
+Враг
+] [button:
+🎯
+Турель
+]
+[button: 🌱 Земля] [button: 🧱 Объекты] [button: ↩] [button: ↪] [button: ⛶] [button: 🩺] [button: ⚙ Скрыть]
+[button: ⟳ Поворот 0°] [button: ⇋ Зеркало] [button: 🔀 Авто-повороты/песок: вкл]
+Растушёвка песка
+[input range: Растушёвка песка = 55]
+55
+🌱 Детализация травы
+[input range: Детализация травы = 70]
+70%
+Размер кисти
+[select: Размер кисти = 1×1* | 2×2 | 3×3]
+[button: − Масштаб] [button: + Масштаб]
+[button: 💾 Auto Save: вкл]
+21×14 · Auto Save вкл
+[button:
+[hidden] 🎨
+Тайлы] [button:
+[hidden] 📁
+Файлы] [button:
+[hidden] 🗺
+Карты] [button:
+[hidden] 🎮
+Интерфейс] [button:
+[hidden] ⚙
+Настройки] [button: ▼]
+[input text: Поиск тайла]
+[button: Все] [button: 🌱 Земля] [button: 🧱 Стены] [button: 🎯 Объекты] [button: ✨ Декор]
+Камень
+Стена · слой: объекты · ⛔ непроходимый · 💥 HP 5
+[button: ✏ Свойства]
+[button:
+Бонус молния
+] [button:
+Кирпич
+⛔ 💥3
+] [button:
+Кирпич тёмный
+⛔ 💥3
+] [button:
+Воронка
+] [button:
+Трава
+] [button:
+Трава 2
+] [button:
+Ёж
+⛔ 🛡
+] [button:
+Ёж 2
+⛔ 🛡
+] [button:
+Металл / бетон
+⛔ 🛡
+] [button:
+Металл / бетон 2
+⛔ 🛡
+] [button:
+Камушки
+] [button:
+Дорога перекрёсток
+] [button:
+Дорога конец
+] [button:
+Дорога гориз.
+] [button:
+Дорога верт.
+] [button:
+Песок / земля
+] [button:
+Песок край
+] [button:
+Плита
+] [button:
+Плита 2
+] [button:
+Плита битая
+] [button:
+Плита битая 2
+] [button:
+Плита битая 3
+] [button:
+Камень
+⛔ 💥5
+] [button:
+Камень 2
+⛔ 💥5
+] [button:
+Танк (спавн)
+] [button:
+Танк врага
+] [button:
+Колея поворот
+] [button:
+Колея угол
+] [button:
+Колея конец
+] [button:
+Колея гориз.
+] [button:
+Колея верт.
+]

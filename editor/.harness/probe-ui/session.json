@@ -1,0 +1,8 @@
+{
+  "schema_version": "hatch.probe_ui_session.v1",
+  "socket": "/home/hatch/workspace/ts-spaces/redaktor-kart/.harness/probe-ui/sock",
+  "slug": "redaktor-kart",
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-2dbf6908-7dfe-410c-96aa-97124a794c58/",
+  "audit_session_id": "78be1cc7-07fd-4dac-b3f6-11112948a850",
+  "pid": 10445
+}

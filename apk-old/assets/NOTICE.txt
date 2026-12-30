@@ -1,0 +1,11 @@
+This game is a modified version of TankzorsPro:
+https://github.com/CyanogenMod13/TankzorsPro
+Licensed under GNU General Public License v3.0 (GPL-3.0).
+Original game code, mechanics, tanks, bullets, UI, sounds and music: TankzorsPro authors.
+Modifications in this build:
+- Only one level is included (the original first mission).
+- Terrain/wall/spike/turret tile graphics replaced with original tiles made for this project
+  (grass, sand/dirt, road, concrete plates, stone wall damage stages, concrete walls,
+  anti-tank hedgehogs, turret).
+- Everything else is unchanged from the original game.
+Source code of the original is available at the link above under GPL-3.0.
