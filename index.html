@@ -325,9 +325,9 @@ function loop(now){requestAnimationFrame(loop);let frame=Math.min(.1,(now-last)/
 requestAnimationFrame(loop);
 // test hook (headless check)
 window.__test={newWorld,step,drive,shoot,world:()=>world,setInput:(d,f)=>{inputDir=d;firing=f;},start:startGame};
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</script><button id="tankChatToggle" type="button">💬 Чат</button>
+<div id="tankChatPanel" hidden><div id="tankChatHead"><span>🌍 Общий чат</span><button id="tankChatClose" type="button" aria-label="Закрыть">×</button></div><div id="tankChatStatus">Подключение…</div><div id="tankChatMessages" aria-live="polite"></div><form id="tankChatForm"><input id="tankChatInput" maxlength="300" autocomplete="off" placeholder="Написать сообщение…"><button id="tankChatSend" type="submit">➤</button></form><div id="tankChatHint">До 300 символов · не отправляй личные данные</div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="./chat-config.js"></script>
 <script src="./chat.js"></script>
-<button id="tankChatToggle" type="button">💬 Чат</button>
-<div id="tankChatPanel" hidden><div id="tankChatHead"><span>🌍 Общий чат</span><button id="tankChatClose" type="button" aria-label="Закрыть">×</button></div><div id="tankChatStatus">Подключение…</div><div id="tankChatMessages" aria-live="polite"></div><form id="tankChatForm"><input id="tankChatInput" maxlength="300" autocomplete="off" placeholder="Написать сообщение…"><button id="tankChatSend" type="submit">➤</button></form><div id="tankChatHint">До 300 символов · не отправляй личные данные</div></div>
 </body></html>
