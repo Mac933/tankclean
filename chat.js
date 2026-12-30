@@ -15,7 +15,16 @@ const tgUser=()=>{try{return window.Telegram&&window.Telegram.WebApp&&window.Tel
 const u=tgUser();
 const nickname=((u&&(u.username?'@'+u.username:[u.first_name,u.last_name].filter(Boolean).join(' ')))||'Игрок').trim().slice(0,32);
 let client=null,channel=null,lastSent=0;
-function setStatus(s){status.textContent=s;}
+let presenceChannel=null,onlineCount=0;
+function renderStatus(s){status.textContent=s+(presenceChannel?' · Онлайн: '+onlineCount:'');}
+function updateOnline(){
+ if(!presenceChannel)return;
+ const state=presenceChannel.presenceState();
+ onlineCount=Object.keys(state).length;
+ renderStatus('Общий чат · подключён');
+}
+
+function setStatus(s){renderStatus(s);}
 function addMessage(m){
  if(messages.querySelector('[data-message-id="'+String(m.id)+'"]'))return;
  const el=document.createElement('div');el.className='tank-chat-msg';el.dataset.messageId=String(m.id);
@@ -30,6 +39,24 @@ async function start(){
   client=window.supabase.createClient(cfg.url,cfg.anonKey);
   const {data:sessionData}=await client.auth.getSession();
   if(!sessionData.session){const {error}=await client.auth.signInAnonymously();if(error)throw error;}
+  const {data:authData}=await client.auth.getSession();
+  const session=authData&&authData.session;
+  if(session){
+   presenceChannel=client.channel('tankclean-game-online',{config:{presence:{key:session.user.id}}});
+   presenceChannel.on('presence',{event:'sync'},updateOnline);
+   presenceChannel.on('presence',{event:'join'},updateOnline);
+   presenceChannel.on('presence',{event:'leave'},updateOnline);
+   presenceChannel.subscribe(async s=>{
+    if(s==='SUBSCRIBED'){
+     await presenceChannel.track({user_id:session.user.id,online_at:new Date().toISOString()});
+     updateOnline();
+    }
+   });
+   document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState==='visible'&&presenceChannel)presenceChannel.track({user_id:session.user.id,online_at:new Date().toISOString()});
+   });
+   window.addEventListener('pagehide',()=>{if(presenceChannel)presenceChannel.untrack();});
+  }
   const {data,error}=await client.from('chat_messages').select('id,nickname,message,created_at').order('created_at',{ascending:false}).limit(50);
   if(error)throw error;
   messages.innerHTML='';(data||[]).reverse().forEach(addMessage);
