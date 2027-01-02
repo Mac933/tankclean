@@ -24,7 +24,7 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#2e4d12;font
 <button id="pauseBtn" class="ui hidden">❚❚</button>
 <div id="joy" class="ui hidden"><div id="stick"></div></div>
 <button id="fire" class="ui hidden">🔥</button>
-<div id="menu" class="overlay"><h1>ТАНЧИКИ</h1><p id="loadMsg">Загрузка…</p><p>Карта из редактора · джойстик слева, огонь справа<br>на компьютере: WASD / стрелки + пробел</p><button class="btn" id="playBtn">⚔ В бой</button></div>
+<div id="menu" class="overlay"><h1>ТАНЧИКИ</h1><p id="loadMsg">Загрузка…</p><p id="players"></p><p>Карта из редактора · джойстик слева, огонь справа<br>на компьютере: WASD / стрелки + пробел</p><button class="btn" id="playBtn">⚔ В бой</button></div>
 <div id="pause" class="overlay hidden"><h1>Пауза</h1><button class="btn" id="resumeBtn">Продолжить</button><button class="btn" id="menuBtn1">В главное меню</button></div>
 <div id="over" class="overlay hidden"><h1 id="overTitle">Победа!</h1><button class="btn" id="againBtn">Ещё раз</button><button class="btn" id="menuBtn2">В главное меню</button></div>
 <script>
@@ -293,7 +293,8 @@ $('playBtn').onclick=startGame;$('againBtn').onclick=startGame;
 $('pauseBtn').onclick=()=>setState('pause');$('resumeBtn').onclick=()=>setState('play');
 $('menuBtn1').onclick=()=>setState('menu');$('menuBtn2').onclick=()=>setState('menu');
 world=newWorld();
-try{document.getElementById('loadMsg').textContent='v2 · готово к бою';}catch(e){}
+try{document.getElementById('loadMsg').textContent='v3 · готово к бою';}catch(e){}
+try{fetch('https://abacus.jasoncameron.dev/hit/maks-tankclean-2026/visits').then(r=>r.json()).then(d=>{if(d&&typeof d.value==='number')document.getElementById('players').textContent='Игроков заходило: '+d.value;}).catch(function(){});}catch(e){}
 // keyboard
 function keyDir(){if(keys.KeyW||keys.ArrowUp)return 0;if(keys.KeyD||keys.ArrowRight)return 90;
  if(keys.KeyS||keys.ArrowDown)return 180;if(keys.KeyA||keys.ArrowLeft)return 270;return -1;}
